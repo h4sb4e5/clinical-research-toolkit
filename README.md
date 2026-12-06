@@ -2,7 +2,7 @@
 
 An open-source toolkit for medical research, biostatistics, and reproducible scientific workflows.
 
-[![tests](https://github.com/OWNER/clinical-research-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/clinical-research-toolkit/actions/workflows/tests.yml)
+[![tests](https://github.com/h4sb4e5/clinical-research-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/h4sb4e5/clinical-research-toolkit/actions/workflows/tests.yml)
 
 ## Objectives
 
@@ -28,7 +28,7 @@ calculations (SciPy or the defining equations of each method).
 Requires Python 3.9 or newer.
 
 ```bash
-git clone https://github.com/OWNER/clinical-research-toolkit.git
+git clone https://github.com/h4sb4e5/clinical-research-toolkit.git
 cd clinical-research-toolkit
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
